@@ -2,7 +2,7 @@
 Install Python 3.6 and run `main.py`.
 
 The result should be a plot that looks somewhat similar to this:
-[[examples/dif10.png]]
+![](examples/dif10.png)
 
 By changing `difficulty = 10` in `main.py`, you can make the test easier or harder to solve.
 
@@ -17,19 +17,20 @@ Based on difficulty, it is determined how many Objects should be present, and ho
 Greater difficulty means more Objects and more changing Attributes.
 
 The Attributes are:
-- Shape (possible values are `[SQUARE, CIRCLE, HORIZONTAL_LINE, VERTICAL_LINE]`)
-- Color (possible values are `[RED, GREEN, BLUE, WHITE, BLACK, YELLOW, CYAN, MAGENTA]`)
-- Position (possible values are `x = [1-3], y = [1-3]`)
+- Shape - `[SQUARE, CIRCLE, HORIZONTAL_LINE, VERTICAL_LINE]`
+- Color - `[RED, GREEN, BLUE, WHITE, BLACK, YELLOW, CYAN, MAGENTA]`
+- Position - `x = [1-3], y = [1-3]`
 
 An Object starts with a random value for each Attribute, and if it is determined that some of its Attributes should be changing, a random collection of Attributes are chosen according to a randomly chosen Pattern.
 
 The Patterns are as follows
-- ShapePattern: Shuffles between 3 randomly chosen Shapes
-- ColorPatter: Shuffles between 3 randomly chosen Colors
-- MovePattern:
-- - Initially picks a random `dx` and `dy` between `-2` and `2` (independently), where `dx + dy != 0`, and changes the Position attribute by `dx` and `dy` for each increment.
-- - Initially decides randomly if an Object's Position should warp or bounce when reaching the end of the grid / a wall.
+- ShapePattern - Shuffles between 3 randomly chosen Shapes
+- ColorPatter - Shuffles between 3 randomly chosen Colors
+- MovePattern
+- - Initially picks a random `dx` and `dy` between `-2` and `2` (independently), where `dx + dy != 0`. Each iteration, Position is updated according to `dx` and `dy`.
+- - Initially decides randomly if Object's Position should warp or bounce when reaching the end of the grid / a wall.
 
 Starting of with the initial position, the next picture of the logical sequence is made by performing a single iteration, where all Objects change their Attributes according to their Patterns.
+That result of the last iteration is not added to the logical sequence, since this is the solution. Instead, it is a added to a list of possible solution choices. To generate more solution choices, the solution itself is cloned, and a random Attribute is changed. It is checked that the visual representation of all solution choices differs with at least one pixel.
 
 
