@@ -7,11 +7,11 @@ The result should be a plot that looks somewhat similar to this:
 
 By changing `difficulty = 10` in `main.py`, you can make the test easier or harder to solve.
 
-Example of `difficulty = 1`
+Example of `difficulty = 1`:
 
 <img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/dif1.png" width="300">
 
-Example of `difficulty = 100`
+Example of `difficulty = 100`:
 
 <img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/dif100.png" width="300">
 
