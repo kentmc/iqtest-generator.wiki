@@ -2,15 +2,18 @@
 Install Python 3.6 and run `main.py`.
 
 The result should be a plot that looks somewhat similar to this:
-<img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/dif10.png" width="250">
+
+<img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/dif10.png" width="300">
 
 By changing `difficulty = 10` in `main.py`, you can make the test easier or harder to solve.
 
 Example of `difficulty = 1`
-[[examples/dif1.png]]
+
+<img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/dif1.png" width="300">
 
 Example of `difficulty = 100`
-[[examples/dif100.png]]
+
+<img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/dif100.png" width="300">
 
 # How it works
 Based on difficulty, it is determined how many Objects should be present, and how many Attributes that will be changing in each picture.
