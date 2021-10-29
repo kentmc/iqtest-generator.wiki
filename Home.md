@@ -2,7 +2,7 @@
 Install Python 3.6 and run `main.py`.
 
 The result should be a plot that looks somewhat similar to this:
-![](https://github.com/kentmc/iqtest-generator/blob/master/examples/dif10.png | width=300)
+<img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/dif10.png" width="250">
 
 By changing `difficulty = 10` in `main.py`, you can make the test easier or harder to solve.
 
