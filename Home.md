@@ -30,7 +30,7 @@ The Patterns are as follows
 * ShapePattern - Shuffles between 3 randomly chosen Shapes
 * ColorPatter - Shuffles between 3 randomly chosen Colors
 * MovePattern
-  * Initially picks a random `dx` and `dy` between `-2` and `2` (independently), where `dx + dy != 0`. Each iteration, Position is updated according to `dx` and `dy`.
+  * Initially picks a random `dx` and `dy` from the list `[-2, -1, 0, 1, 2]` where both `dx` and `dy` cannot be `0`. Each iteration, Position is updated according to `dx` and `dy`.
   * Initially decides randomly if Object's Position should warp or bounce when reaching the end of the grid / a wall.
 
 
