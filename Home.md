@@ -15,6 +15,8 @@ Example of `difficulty = 100`:
 
 <img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/difficulty-100.png" width="300">
 
+Examples of puzzles with difficulties from 1 to 100 is located in `/examples`.
+
 # How it works
 Based on difficulty, it is determined how many Objects should be present, and how many Attributes that will be changing in each picture.
 Greater difficulty means more Objects and more changing Attributes.
