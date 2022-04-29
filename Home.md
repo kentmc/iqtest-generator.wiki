@@ -3,26 +3,26 @@ Install Python 3.6 and run `main.py`.
 
 The result should be a plot that looks somewhat similar to this:
 
-<img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/dif10.png" width="300">
+<img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/difficulty-010.png" width="300">
 
 By changing `difficulty = 10` in `main.py`, you can make the test easier or harder to solve.
 
 Example of `difficulty = 1`:
 
-<img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/dif1.png" width="300">
+<img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/difficulty-001.png" width="300">
 
 Example of `difficulty = 100`:
 
-<img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/dif100.png" width="300">
+<img src="https://github.com/kentmc/iqtest-generator/blob/master/examples/difficulty-100.png" width="300">
 
 # How it works
 Based on difficulty, it is determined how many Objects should be present, and how many Attributes that will be changing in each picture.
 Greater difficulty means more Objects and more changing Attributes.
 
 The Attributes are:
-* Shape - `[SQUARE, CIRCLE, HORIZONTAL_LINE, VERTICAL_LINE]`
-* Color - `[RED, GREEN, BLUE, WHITE, BLACK, YELLOW, CYAN, MAGENTA]`
-* Position - `x = [1-3], y = [1-3]`
+* Shape: `[SQUARE, CIRCLE, HORIZONTAL_LINE, VERTICAL_LINE]`
+* Color: `[RED, GREEN, BLUE, WHITE, BLACK, YELLOW, CYAN, MAGENTA]`
+* Position: `x in [1, 2, 3], y in [1, 2, 3]`
 
 An Object starts with a random value for each Attribute, and if it is determined that some of its Attributes should be changing, a random collection of Attributes are chosen according to a randomly chosen Pattern.
 
